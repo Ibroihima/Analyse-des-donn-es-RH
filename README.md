@@ -12,38 +12,38 @@ ressources humaines** à travers un tableau de bord interactif.
 ## 🚀 Fonctionnalités
 
 -   Visualisation des **indicateurs globaux** :
-    -   Total des employés\
-    -   Salaire moyen\
-    -   Satisfaction moyenne au travail\
-    -   Note moyenne de performance\
+    -   Total des employés
+    -   Salaire moyen
+    -   Satisfaction moyenne au travail
+    -   Note moyenne de performance
     -   Âge moyen
 -   Analyses détaillées :
-    -   **Salaire moyen par département** (Sales, HR, R&D)\
-    -   **Salaire moyen par rôle** (Manager, Research Director, etc.)\
-    -   **Répartition des employés par genre et département**\
-    -   **Répartition par niveau d'éducation et domaine d'étude**\
-    -   **Analyse par tranche d'âge et genre**\
+    -   **Salaire moyen par département** (Sales, HR, R&D)
+    -   **Salaire moyen par rôle** (Manager, Research Director, etc.)
+    -   **Répartition des employés par genre et département**
+    -   **Répartition par niveau d'éducation et domaine d'étude**
+    -   **Analyse par tranche d'âge et genre**
     -   **Satisfaction au travail en fonction des rôles**
 
 ------------------------------------------------------------------------
 
 ## 🗂️ Données utilisées
 
-Le projet utilise le fichier :\
+Le projet utilise le fichier :
 - `HR Data Sample dataset.xlsx`
 
-Contenant des informations sur les employés :\
-- Genre, âge, éducation\
-- Département et rôle\
-- Salaire\
+Contenant des informations sur les employés :
+- Genre, âge, éducation
+- Département et rôle
+- Salaire
 - Niveau de satisfaction et de performance
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Outils & Technologies
 
--   **Power BI** (visualisation & création du dashboard)\
--   **Excel / CSV** (préparation et nettoyage des données)\
+-   **Power BI** (visualisation & création du dashboard)
+-   **Excel / CSV** (préparation et nettoyage des données)
 -   **Python / Pandas** *(optionnel si traitement en amont)*
 
 ------------------------------------------------------------------------
@@ -57,10 +57,10 @@ Contenant des informations sur les employés :\
 ## 📌 Insights principaux
 
 -   Les **Managers et Research Directors** ont les salaires les plus
-    élevés.\
+    élevés.
 -   La **satisfaction au travail** est relativement basse (2.73/5 en
-    moyenne).\
--   La majorité des employés proviennent du domaine **Life Sciences**.\
+    moyenne).
+-   La majorité des employés proviennent du domaine **Life Sciences**.
 -   La répartition par genre reste équilibrée mais varie selon les
     départements.
 
@@ -68,5 +68,5 @@ Contenant des informations sur les employés :\
 
 ## 👤 Auteur
 
-Projet réalisé par **\[ATHOUMANI Ibroihima]**\
-📧 Contact : \[athoumani.ibroihima@gmail.com\]
+Projet réalisé par **\ATHOUMANI Ibroihima**
+📧 Contact : \athoumani.ibroihima@gmail.com\
