@@ -43,8 +43,7 @@ Contenant des informations sur les employés :
 ## 🛠️ Outils & Technologies
 
 -   **Power BI** (visualisation & création du dashboard)
--   **Excel / CSV** (préparation et nettoyage des données)
--   **Python / Pandas** *(optionnel si traitement en amont)*
+-   **Python / Pandas** *(Pour le traitement et le netoyage des données)*
 
 ------------------------------------------------------------------------
 
