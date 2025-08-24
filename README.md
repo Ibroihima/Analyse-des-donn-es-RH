@@ -68,5 +68,5 @@ Contenant des informations sur les employés :
 
 ## 👤 Auteur
 
-Projet réalisé par **\ATHOUMANI Ibroihima**
-📧 Contact : \athoumani.ibroihima@gmail.com\
+Projet réalisé par **ATHOUMANI Ibroihima**
+📧 Contact : athoumani.ibroihima@gmail.com
